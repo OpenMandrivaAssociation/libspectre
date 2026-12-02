@@ -13,10 +13,10 @@
 Summary:	Postscript rendering library
 Name:		libspectre
 Version:	0.2.12
-Release:	1
+Release:	2
 License:	GPLv2+
 Group:		System/Libraries
-Url:		https://libspectre.freedesktop.org/wiki/
+Url:		https://wiki.freedesktop.org/Software/libspectre/
 Source0:	http://libspectre.freedesktop.org/releases/%{name}-%{version}.tar.gz
 BuildRequires:	autoconf
 BuildRequires:	automake
